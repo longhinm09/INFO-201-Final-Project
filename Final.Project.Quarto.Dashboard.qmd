@@ -1,0 +1,646 @@
+---
+title: "Wealth & Crime in the Seattle Area"
+author: Lillian Petersen, Martina Longhin, Anika Rao
+date: today
+format:
+  dashboard:
+    orientation: rows
+    scrolling: true
+    theme: [flatly] 
+    embed-resources: true
+---
+# Overview
+## Row {.flow}
+### Column {width=70%}
+::: {.panel-tabset}
+
+## 1.1: Providing Topical Overview
+
+::: {.panel-tabset}
+
+### Big Picture Questions
+
+::: {.card fill="false" title="**[Big Picture Questions]{.underline}**"}
+
+1. Where is the most police activity taking place in the Greater Seattle Area?
+
+2. Are the differences in the number of complaints in an area directly related to wealth?
+
+3. What incidents are being reported the most frequently in which neighborhoods?
+
+:::
+
+### Background
+
+::: {.card fill="false" title="**[Background]{.underline}**"}
+
+The correlation between wealth and crime in Seattle is an issue that has held significant prevalence in recent years. Recent studies have found similar results to what we have found in our research.
+
+Another set of researchers [studied this issue last year](https://medium.com/@daev1728/income-disparity-and-its-impact-on-crime-in-seattle-neighborhoods-2475a79f08e7). This study had similar results to what we have found in our research, being that the income of a neighborhood and the crime that takes place there do not have a strong correlation. 
+
+This issue has also been analyzed by [CBS](https://www.cascadepbs.org/politics/2022/05/how-does-seattle-feel-about-crime-its-complicated/), interviewing residents who are living under the borders of the Seattle Police Department precincts. This report shows that there are oftentimes misrepresentations or different perceptions on crime depending on an individuals wealth status, age, and other identifying factors. 
+
+- As can be seen under the tab titled "Question 2", the wealthiest area in Seattle has the highest reported amount of crime. Therefore, it can be assumed that there is a chance crime is misreported in this area because the individuals living there have a tainted perception of what may be considered dangerous to them. This is important to consider while analyzing our data sources.
+:::
+
+### Data Sources
+
+::: {.card fill="false" title="**[Data Sources]{.underline}**"}
+
+Source #1: [Seattle City GeoData website](https://data-seattlecitygis.opendata.arcgis.com/datasets/SeattleCityGIS::incomes-occupations-and-earnings-seattle-neighborhoods/about)
+
+Source #2: [Seattle Open Data website](https://data.seattle.gov/Public-Safety/Call-Data/33kz-ixgy/about_data)
+
+:::
+
+### Justification
+
+::: {.card fill="false" title="**[Justification]{.underline}**"}
+
+The analysis of this topic is important because it can help better shape public policy for keeping individuals living in Seattle as safe as possible, regardless of wealth. Currently, it can be seen that the wealthier areas in Seattle have a higher police presence, leading to higher reporting of crime. By studying the inequality in where the police forces are most commonly distributed currently, we can offer suggestions surrounding the areas that may be considered the most unsafe in Seattle and redistribute the police forces to those areas to keep the people living there as safe as possible. 
+
+:::
+
+### Ethics 
+
+::: {.card fill="false" title="**[Ethics]{.underline}**"}
+
+Some ethical questions and potential limitations to focus on surrounding this topic include:
+
+- Does the data collected reflect any biases of the individuals who are reporting the crimes (age, wealth status, gender, etc.)?
+- Does the data reflect crime or policing?
+- Could these datasets stigmatize low-income groups?
+- Is the data fairly distributed?
+
+By considering this information, we are better able to analyze the data and its potential limitations.
+
+:::
+
+:::
+
+## 1.2: Providing Data Context
+
+::: {.panel-tabset}
+
+### Dataset #1
+
+::: {.card fill="false" title="**[Dataset #1]{.underline}**"}
+
+The link to Dataset #1 [can be found here](https://data-seattlecitygis.opendata.arcgis.com/datasets/SeattleCityGIS::incomes-occupations-and-earnings-seattle-neighborhoods/about).
+
+This data was collected by the American Community Survey (ACS), which is part of the United States Census Bureau. The dataset was compiled by the City of Seattle.
+
+This dataset focuses on the incomes of people living in certain neighborhoods in the Greater Seattle Area, as well as other general statistics about housing, average number of people and families living together, etc.  This source reliably collected data over the span of five years to reduce sampling variability. It is a non-partisan government organization that has been trusted for decades.
+
+This dataset includes the income, occupation, and earnings information for different neighborhoods in the Greater Seattle Area. It also includes aggregate household income, median household income, family and nonfamily household income, income distribution, and employment occupation, which are all important for analyzing wealth in a certain area. This allows researchers to compare economic conditions and income differences across different parts of Seattle, similar to the information in Dataset #2.
+
+This data was collected in 2026 and has over 2000 recordings made.
+:::
+
+### Dataset #2
+
+::: {.card fill="false" title="**[Dataset #2]{.underline}**"}
+
+The link to Dataset #2 [can be found here](https://www.seattle.gov/police/information-and-data/data/public-data-sets?).
+
+This data was collected by the the city of Seattle.
+
+The Seattle Police Department (SPD) has multiple datasets available online for analysis. One important dataset that they provide is their crime dataset, which ranges from 1900-present, containing over 1.5 million police recordings made. SPD reports using the National Incident-Based Reporting System (NIBRS) to standardize crime classifications, allowing researchers to compare crime trends over time. It also allows for suggestions to be made about new police force allocation and distribution.
+
+This dataset measures information such as the report number, date and time of the offense, offense category, and location that the offense took place.
+
+:::
+
+:::
+
+## 1.3: Group Information
+
+::: {.panel-tabset}
+
+### Lillian Petersen
+
+
+Lillian Petersen's (Department of Political Science, University of Washington; lilli5@uw.edu) interest in this project topic stems from living in Seattle and needing to be able to rely on the police to feel as safe as possible living in a highly urban area. Living in the UDistrict, which is one of the poorest neighborhoods in the Greater Seattle area, this issue is relevant and important to be aware of, especially as a female student. She is interested in informatics and data studies, as she is pursuing the informatics minor at the University of Washington.
+
+### Martina Longhin
+
+
+Martina Longhin's (Department of Biology, University of Washington; longhinm@uw.edu) interest in this topic stems in an interest in observing how certain variables can shape a community’s outlook, and one such comparison can be the one explored in this project. Working with data and knowing how to navigate prejudice and bias in data is important as an aspiring researcher.
+
+
+### Anika Rao
+
+
+Anika Rao's (Program on the Environment, Law, Societies, and Justice Department, University of 
+Washington; raoanika@uw.edu) interest in this project comes from the work she did in an LSJ 200 class studying how law enforcement chooses which areas to survey and conduct more comprehensive policing form. Learning about discrepancies in treatment or conduct from Police officers depending on the precinct they are working on is something she is passionate about as someone who wants to go into civil rights law. 
+
+:::
+
+:::
+
+### Column {width=30%}
+![Seattle Police Department Precinct Boundaries](seattle_precincts.png)
+
+# Question 1 {orientation="rows" scrolling="true"}
+
+
+```{r}
+#| include: false
+
+library(dplyr)
+library(ggplot2)
+
+df <- read.csv("combined_data.csv")
+```
+
+## Row {.flow}
+
+::: {.card fill="false" title="Research Question"}
+**Does the percentage of complaint files with at least one sustained finding vary with precinct average household income?**
+
+We use the joined complaint and income dataset to explore whether complaint outcomes differ across Seattle's five police precincts. A scatterplot places income and outcome percentages on two numerical axes, making it possible to look for an association. Each point represents one precinct.
+:::
+
+## Row {.flow}
+### Column {width=70%}
+
+```{r}
+#| fill: false
+#| echo: true
+#| code-summary: Show analysis code
+#| message: false
+
+# Counting both "Sustained" and "Sustained Rapid Adjudication" as sustained outcomes
+# Create one row per completed complaint file
+
+case_outcomes <-
+  df |>
+  filter(Case.Status == "Completed") |>
+  group_by(Incident.Precinct, File.Number) |>
+  summarize(
+    has_recorded_outcome = any(!is.na(Finding) & Finding != "-"),
+    sustained = if_else(
+      any(Finding %in% c("Sustained", "Sustained Rapid Adjudication")),
+        1,
+        0
+    ),
+    average_household_income = mean(average_income_by_precinct)
+  ) |>
+  filter(has_recorded_outcome)
+
+# Calculate percentage with at least one sustained finding
+precinct_outcomes <-
+  case_outcomes |>
+  group_by(Incident.Precinct) |>
+  summarize(
+    total_files = n(),
+    sustained_files = sum(sustained),
+    average_household_income = mean(average_household_income)
+  ) |>
+  mutate(
+    percent_sustained = sustained_files / total_files * 100
+  )
+
+income_correlation <- cor(
+  precinct_outcomes$average_household_income,
+  precinct_outcomes$percent_sustained,
+  method = "pearson"
+)
+
+```
+
+
+### Column {width=30%}
+
+::: {.card fill="false" title="Why we prepared the data this way"}
+We exclude active files because their findings may not be final. Repeated records belonging to the same file within a precinct are summarized together so that a file with several allegation records is counted once. A file counts as sustained if at least one of its records is labeled Sustained or Sustained Rapid Adjudication.
+
+We exclude completed files whose findings are all missing or recorded as "-". Completed files with other recorded outcomes, including mediation and supervisory action, remain in the denominator. Our percentage therefore describes completed complaint files with a recorded outcome, rather than only files resolved through a full investigation. We use percentages because precincts have different numbers of eligible files. 
+:::
+
+::: {.card fill="false" title="Income Correlation"}
+A negative income_correlation means that precincts with higher average household incomes tend to have lower percentages of complaint files with at least one sustained finding.
+
+```{r}
+
+income_correlation
+
+```
+
+:::
+
+## Row {.flow}
+### Column {.flow width=45%}
+```{r}
+#| echo: true
+#| message: false
+#| fill: false
+
+graph_1 <-
+ggplot(
+  data = precinct_outcomes,
+  mapping = aes(
+    x = average_household_income,
+    y = percent_sustained,
+    color = Incident.Precinct
+  )
+) +
+  geom_point(size = 4) +
+  labs(
+    title = "Household income and sustained complaint findings",
+    x = "Average household income ($)",
+    y = "Complaint files with a sustained finding (%)",
+    color = "Precinct"
+  ) +
+  theme_minimal()
+```
+
+
+### Column {.flow width=55%}
+```{r}
+#| fill: false
+#| message: false
+#| echo: false
+#| fig-alt: "A labeled scatterplot with one point per Seattle police precinct. The horizontal axis shows average household income and the vertical axis shows the percentage of eligible complaint files with at least one sustained finding."
+
+graph_1
+```
+
+
+## Row {.flow}
+::: {.card fill="false" title="What the visualization shows"}
+The point positions compare each precinct's average household income with its sustained-file percentage. Colors identify the precincts. This helps us examine whether higher-income precincts tend to have higher or lower percentages without counting repeated complaint rows as separate income observations.
+
+In the results we examined, South and Southwest have lower average household incomes and higher sustained-file percentages, approximately 16.7% and 16.0%. North and East have percentages around 10.9% and 10.7%. West has the highest average household income and a percentage around 12.2%, so the pattern does not decrease consistently as income increases.
+
+**Answer:** The current data show an overall negative association between precinct income and the percentage of eligible complaint files with a sustained finding, with differences among the individual precincts.
+:::
+
+## Row {.flow}
+::: {.card fill="false" title="Coding Notes"}
+**Coding Notes**
+I used any() to determine whether each complaint file contained at least one sustained finding across its allegation records. I needed to check a condition across all records belonging to a file; counting allegation rows would not provide this file-level classification. I learned how to combine any() with group_by() and summarize() with the help of the [textbook](https://r4ds.hadley.nz/logicals.html#summary). I also learned to use cor() through this [website](https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/cor) to calculate Pearson’s correlation coefficient, which summarizes the direction and strength of a linear relationship, ranging from −1 to 1. Calculating it gives us a numerical summary of the association that is difficult to judge precisely from the scatterplot alone. All formatting was learned from the [textbook](https://r4ds.hadley.nz/quarto-formats.html). 
+:::
+
+# Question 2 {orientation="rows" scrolling="true"}
+
+::: {.card fill="false" title="Research Question"}
+
+**Are the differences in the number of complaints in an area directly related to wealth?**
+
+:::
+
+
+## Row {.flow}
+
+```{r}
+#| fill: false
+#| message: false
+#| echo: true 
+#| code-fold: true
+## neighborhood and wealth comparison, data from first project
+library(ggplot2)
+library(dplyr)
+
+police_df <- read.csv("Office_of_Police_Accountability_Complaints_20261113.csv")
+income_df <- read.csv("incomes_Neighborhoods_-2791351472248828674.csv")
+
+income_neighborhoods <-
+  income_df |>
+  filter(Neighborhood.Type == "CRA", ACS.Vintage == "5Y24")
+
+income_neighborhoods <-
+  income_neighborhoods |>
+  mutate(
+    precinct = "Unassigned"
+  )
+
+income_neighborhoods$precinct[
+  income_neighborhoods$"Neighborhood.Subtype" %in% c("Southwest", "Delridge Neighborhoods")
+] <- "Southwest"
+
+income_neighborhoods$precinct[
+  income_neighborhoods$"Neighborhood.Subtype" %in% c("North","Northwest", "Northeast", "Ballard")
+] <- "North"
+
+income_neighborhoods$precinct[
+  income_neighborhoods$"Neighborhood.Subtype" %in% c("Lake Union","Magnolia/Queen Anne", "Downtown")
+] <- "West"
+
+income_neighborhoods$precinct[
+  income_neighborhoods$"Neighborhood.Subtype" %in% c("Central","East")
+] <- "East"
+
+income_neighborhoods$precinct[
+  income_neighborhoods$"Neighborhood.Subtype" %in% c("Greater Duwamish", "Southeast")
+] <- "South"
+
+income_by_precinct <-
+  income_neighborhoods |>
+  group_by(precinct) |>
+  summarise(
+    total_income = sum(Aggregate.Household.Income), 
+    total_houses = sum(Total.Households)
+  ) |>
+  mutate(
+    average_income_by_precinct = total_income / total_houses
+  )
+
+police_clean <-
+  police_df |>
+  filter(Incident.Precinct %in% c("Southwest", "South", "North", "East", "West"))
+
+combined_data <-
+  left_join(police_clean, income_by_precinct, join_by("Incident.Precinct" == "precinct"))
+
+summary_combined <-
+  combined_data |>
+  group_by(Incident.Precinct) |>
+  summarise(
+    number_of_complaints = length(unique(File.Number)),
+    average_household_income = mean(average_income_by_precinct)
+  )
+```
+
+## Row {.flow}
+### Column {width=40%}
+```{r}
+#| fill: false
+#| code-summary: Show analysis code
+#| echo: true
+
+graph_2 <- ggplot(data = summary_combined) +
+  geom_col(
+    mapping = aes(
+      x = Incident.Precinct, 
+      y = number_of_complaints, 
+      fill = average_household_income)
+  ) +
+  labs(
+    title = "Number of Complaints per Precinct",
+    x = "Precinct", 
+    y = "Number of Complaints",
+    fill = "Average Income in USD"
+  )
+
+```
+
+### Column {width=60%}
+```{r}
+#| fill: false
+#| echo: false
+#| fig-alt: "A bar graph that shows the number of complaints per Seattle policing precinct filled in with a shade of blue that represents the amount of wealth in that area with the wealthiest being dark blue and the poorest being dark blue. It shows that the West precinct had the highest number of police reports and the highest wealth, and the Southwest precinct had the lowest number of police reports and the second lowest wealth."
+
+graph_2
+
+```
+
+## Row {.flow}
+::: {.card fill="false" title="What the visualization shows"}
+This graph shows that there is an unexpected relationship between wealth in the Seattle precincts and the amount of police activity in the area. We expected there to be a correlation between wealth and police activity (specifically more wealth = less crime, and vice versa), but this data seems to show that there is not as strong of a correlation between these two as we previously assumed. Therefore, it can be assumed that there is no direct correlation between wealth status of a neighborhood and its police activity in the Greater Seattle Area.
+:::
+
+## Row {.flow}
+
+```{r}
+#| echo: true 
+#| code-fold: true
+#| fill: false
+#| message: false
+#| output: false
+
+##load zipfile for basic seattle polygon map
+
+unzip(
+  "Seattle_Area_Polygon_8508314938167916842.zip",
+  exdir = "Seattle_Area_Polygon"
+)
+library(sf)
+library(dplyr)
+library(plotly)
+library(ggplot2)
+
+seattle_map <- st_read(
+  "Seattle_Area_Poly.shp")
+
+##divide map into SPD precincts and fill in using wealth and crime data
+
+precinct_map <- st_read(
+  "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/ArcGIS/rest/services/SPD_Boundaries/FeatureServer/1/query?where=1%3D1&outFields=*&returnGeometry=true&f=geojson"
+)
+
+map_data <-
+  precinct_map |>
+  mutate(
+    precinct = tolower(trimws(precinct))
+  ) |>
+  left_join(
+    summary_combined |>
+      mutate(
+        precinct = tolower(trimws(Incident.Precinct))
+      ),
+    by = "precinct"
+  )
+
+combined_data <-
+  left_join(police_clean, income_by_precinct, join_by("Incident.Precinct" == "precinct"))
+
+map_data <-
+  precinct_map |>
+  mutate(
+    precinct = case_when(
+      precinct == "E" ~ "East",
+      precinct == "N" ~ "North",
+      precinct == "S" ~ "South",
+      precinct == "SW" ~ "Southwest",
+      precinct == "W" ~ "West"
+    )
+  ) |>
+  left_join(
+    summary_combined,
+    by = c("precinct" = "Incident.Precinct")
+  )
+
+map_data <- map_data |>
+  mutate(
+    hover_text = paste0(
+      "Precinct: ", precinct,
+      "<br>Average Household Income: ",
+      scales::dollar(average_household_income)
+    )
+  )
+
+precinct_graph <- ggplot(data = map_data) +
+  geom_sf(
+    aes(
+      fill = average_household_income,
+      text = hover_text
+    ),
+    color = "black",
+    linewidth = 0.7
+  ) +
+  scale_fill_gradient(
+    low = "darkblue",
+    high = "lightblue",
+    name = "Average Household Income",
+    labels = scales::label_dollar()
+  ) +
+  labs(
+    title = "Average Household Income by Seattle Police Precinct"
+  ) +
+  theme_minimal()
+
+ggplotly(
+  precinct_graph,
+  tooltip = "text"
+)
+
+```
+
+## Row {.flow}
+```{r}
+#| fill: false
+#| echo: false 
+#| message: false 
+
+  ggplotly(
+  precinct_graph,
+  tooltip = "text"
+)
+```
+
+## Row {.flow}
+::: {.card fill="false" title="Coding Notes"}
+The basic tools used for this graph include both the summarize() and mutate() functions. The intermediate tools used for this question include the creation of an interactive map using ggplotly() with geographic borders surrounding the area that each SPD precinct covers. This map helps visualize where the most crime is taking place in comparison with the wealth in that area. No outside coding tools were used for this portion of the project.
+:::
+
+# Question 3
+## Row
+
+::: {.card fill="false" title="Research Question"}
+**Which Incidents Are Being Reported Most Frequently in Which Neighborhoods? **
+We used the police dataset to analyze which incidents were most frequently occurring in each precinct, creating multiple tables on which incident occurs the most frequently in each precinct, as well as the frequency at which each incident occurs in each precinct.
+::: 
+
+## Row {.flow}
+### Column {width=30%}
+
+```{r}
+#| fill: false
+#| echo: true
+#| code-summary: Show analysis code
+#| message: false
+## Create a new data frame with only 
+## our relevant variables: 
+## Incident Precinct and Incident Type 
+
+library(dplyr)
+library(ggplot2) 
+Incident_location_df <-
+select(df, Incident.Precinct,
+ Incident.Type) 
+```
+
+
+::: {.card fill="false" title="What the visualization shows"}
+This figure is a colorized, stacked bar chart which shows the number of incidents in each precinct as well as the frequency of each type of violation. In the chart, each section is colored in correspondence to a type of violation, options being an Office of Police Accountability (OPA) Investigation, a Contact Log error, an OPA Expedited Violation, an OPA Mediation (a type of conflict resolution done by the OPA), an OPA Rapid Adjudication (the same process as a Mediation, but faster), and Supervisor Action. Additionally, each colorized violation section takes up the amount of space on the bar in proportion to the frequency of the violation in relation to overall precinct violation frequency. 
+
+As we can see in this bar chart, the West precinct has the largest number of complaints across all the precinct, and in each precinct, the most violation type is an OPA investigation. This may be because the category of "OPA investigation" is the most broad, so most incidents tend to fall within that subcategory. 
+:::
+
+### Column {width=70%}
+
+```{r}
+#| fill: false
+#| code-summary: Show analysis code
+#| echo: true
+#| output: false
+
+graph_3 <- ggplot(Incident_location_df, 
+    aes (x = Incident.Precinct, fill = Incident.Type)
+    ) + 
+    geom_bar (alpha = 1) + 
+    labs(
+      title = "Incident Count and Frequency per Precinct", 
+      x = "Precinct", 
+      y = "Count",
+      fill = "Incident Type") + 
+    theme_minimal()
+```
+
+```{r}
+## Graph 
+#| fill: false
+#| echo: false
+#| fig-alt: "Figure displays a stacked bar chart showing the incident count of the reported incidents within the OPA dataset as well as a color-coded stack of how the frequently each type of incident occurs within each precinct. The West precinct has the most incidents, and the most frequent incident type in all of the precincts are OPA investigations."
+
+graph_3
+```
+
+## Row {.flow}
+
+```{r}
+#| fill: false
+#| echo: true
+#| code-summary: Show analysis code
+#| message: false
+## Find the exact frequency of each incident type in each precinct by filtering the data and creating a frequency table for each precinct. 
+
+South_Incident_Freq <-filter ( Incident_location_df,
+Incident.Precinct == "South" ) 
+southfreq <- table(South_Incident_Freq)
+knitr::kable(southfreq)
+
+North_Incident_Freq <-filter ( Incident_location_df,
+Incident.Precinct == "North" ) 
+northfreq <- table(North_Incident_Freq)
+knitr::kable(northfreq)
+    
+West_Incident_Freq<-filter ( Incident_location_df,
+Incident.Precinct == "West" ) 
+westfreq <- table(West_Incident_Freq)
+knitr::kable(westfreq)
+
+Southwest_Incident_Freq<-filter ( Incident_location_df,
+Incident.Precinct == "Southwest" )  
+southwestfreq <- table(Southwest_Incident_Freq)
+knitr::kable(southwestfreq)
+
+East_Incident_Freq<-filter ( Incident_location_df,
+Incident.Precinct == "East" )  
+eastfreq <- table(East_Incident_Freq)
+knitr::kable(eastfreq)
+
+```
+
+## Row {.flow}
+::: {.card fill="false" title="What the tables show"}
+The tables shown were produced using the filter() and group_by functions. I separated each precinct into its own dataframe, then made frequency tables of each precinct's incident counts. In the North, West, and Southwest precincts, the OPA Rapid Adjudication column is missing, because there are no incident counts in those precincts, meaning they have no frequency in these areas. In each precinct though, the most frequent type of incident is a general OPA investigation, while the least frequently occurring incident is the OPA Rapid Adjudication. The reason for the Rapid Ajudication being the incident with the lowest frequency could be because in large systems like the police force, it may be logistically implausible to have rapid adjudications for too many incidents, so the OPA has to prioritize extremely high-level cases to be assigned to this incident type. 
+:::
+
+## Row {.flow}
+
+::: {.card fill="false" title="Question Answer and Coding Notes"}
+Because of how the OPA collects data, it is impossible to directly assess which neighborhoods have which complaints, because the OPA collects compliant data by precinct instead of neighborhood. Our original course of action was to aggregate the data to place each neighborhood within a precinct to analyze which neighborhoods belong to which precincts, but because we don't have the data due to how the information is documented, we cannot know exactly which neighborhoods have which frequency of incidents. However, due to the results displayed in the tables and chart above, showing the continuity of OPA Investigations being the most common incident type in each precinct, it might be adequate for the sake of this question to say that as a whole, the most frequent incident type for the neighborhoods of Seattle are an OPA Investigation. 
+
+**Coding Notes:**
+The tools within this section are the filter() and group_by functions to selecyt the incident frequencies in each precinct. There were no external tools used in this section of the project, as I could luckily answer the question using material we covered in class, with additional usage of the O'Reilly textboox to understand Knitr formatting better through the attached hyperlink. 
+
+:::
+
+
+# Summary
+
+## Row {.flow}
+### Column{width=70%}
+
+:::{.card fill="false" title="Summary"}
+ 
+  One takeaway from this project is that the crimes taking place in the Greater Seattle Area appear to have little to no correlation with the general wealth in that area. Before comparing the data from our two datasets, we hypothesized that precincts with lower wealth levels would report higher rates of crime, while wealthier precincts would report lower rates. However, when comparing the two datasets, we found that this was not the case. Instead, we found that the highest number of reported crimes occurred in the wealthiest Seattle precinct. Another takeaway that we had from this project was that the majority of reports created led to an OPA investigation, or a formal look into the alleged misconduct. This finding proves that the majority of reports are being seriously considered by law enforcement, showing that the majority of reports can be taken as legitimate data in regards to the lack of correlation between wealth and crime. Our final takeaway was that the neighborhoods in the South and Southwest precincts had the lowest average income as well as the highest average sustained-file percentages, showing that the pattern of a lack of correlation between wealth and income is not entirely consistent across all precincts. However, the majority of the precincts do follow this pattern, proving our first takeaway to be accurate.
+
+  If further research were conducted on this topic, we recommend giving greater consideration to the ethical concerns outlined on the overview page. It is important to recognize the potential for misrepresentation in crime reporting, as well as other limitations within the datasets, particularly those related to demographic and socioeconomic factors such as age, gender, and changes in wealth status. Taking these factors into greater consideration could provide a more complete understanding of the relationship between crime and wealth and potentially lead to different conclusions.
+  
+:::
+
+### Column {width=30%}
+![](Seattle_Police_Logo-Badge.png)
